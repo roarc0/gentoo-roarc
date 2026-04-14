@@ -20,12 +20,12 @@ RDEPEND="
 	dev-libs/libevdev
 	dev-libs/libinput
 	dev-libs/wayland
-	=gui-libs/wlroots-0.17*:=[X?]
+	=gui-libs/wlroots-0.20*:=[X?]
 	x11-libs/libxkbcommon:=[X?]
 	x11-libs/pixman
 "
 DEPEND="${RDEPEND}"
-EZIG_VISION="0.11*"
+EZIG_VISION="0.15*"
 BDEPEND="
 	|| ( =dev-lang/zig-${EZIG_VISION} =dev-lang/zig-bin-${EZIG_VISION} )
 	dev-libs/wayland-protocols
